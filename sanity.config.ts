@@ -3,14 +3,16 @@ import {structureTool} from 'sanity/structure'
 import {visionTool} from '@sanity/vision'
 import {schemaTypes} from './schemaTypes'
 
+import {myStructure} from './deskStructure'
+
 export default defineConfig({
   name: 'default',
   title: 'miorola-studio',
 
-  projectId: 'j7pvcw34',
+  projectId: 'bui6vle4',
   dataset: 'production',
 
-  plugins: [structureTool(), visionTool()],
+  plugins: [structureTool({structure: myStructure}), visionTool()],
 
   schema: {
     types: schemaTypes,
